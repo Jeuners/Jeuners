@@ -1,12 +1,16 @@
 # H.G.O. Dillenberg
 
-KI- und Digital-Coach aus Hilden. IT-Praxis seit 1998.
+Purple Team und Cyber Defense aus Hilden. IT seit 1998. Ich suche eine Anstellung.
 
-Ich bringe Teams und Auszubildenden bei, KI und digitale Werkzeuge sicher und sinnvoll zu nutzen: verständlich erklärt, vor Ort und mit Blick auf den Datenschutz.
+Ich denke Angriffe durch, um Verteidigung belastbar zu machen: Schwachstellen finden, bevor es andere tun, und sie dann dauerhaft schließen.
+
+Audiovisuelle Vorstellung: **[dill.es](https://dill.es/)**
 
 ---
 
 ### Projekte
+
+**[logpy-cyberdefense-rag-kit](https://github.com/Jeuners/logpy-cyberdefense-rag-kit)** ist ein Purple-Team-Werkzeug mit CISA KEV und MITRE ATT&CK.
 
 **[readpace](https://github.com/Jeuners/readpace)** prüft, ob Texte in Erklärvideos lange genug zu lesen sind, und passt das Timing der Szenen an echte Lesegeschwindigkeiten an.
 
@@ -16,10 +20,10 @@ Ich bringe Teams und Auszubildenden bei, KI und digitale Werkzeuge sicher und si
 
 ### Arbeitsweise
 
-- KI als Werkzeug im Alltag: Schreiben, Recherche, Programmieren, Erklärvideos.
+- Detect, Investigate, Lockdown, Evolve, Secure: immer in dieser Reihenfolge.
 - Vertrauliches bleibt im Haus: wo nötig mit KI-Modellen auf eigener Hardware.
 - Jedes Ergebnis wird geprüft. Die Verantwortung bleibt beim Menschen.
 
 ---
 
-Mehr über mich und eine Arbeitsprobe: **[dillenberg.net](https://dillenberg.net)**
+Website: **[dillenberg.net](https://dillenberg.net)** · Kontakt am schnellsten per Direktnachricht auf X: **[@Jeuner](https://x.com/Jeuner)**
